@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "282795095091",
+    "project_id": "courseflutter-a2be0",
+    "storage_bucket": "courseflutter-a2be0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:282795095091:android:30b62c6319a8cbc9599f46",
+        "android_client_info": {
+          "package_name": "com.example.appproject"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "282795095091-83knlbv2rbspprdi9ba80qjtjcfp67qa.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiiN1EQy9XQu_iTdk2S_CuBx-v9G0qor8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "282795095091-83knlbv2rbspprdi9ba80qjtjcfp67qa.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
